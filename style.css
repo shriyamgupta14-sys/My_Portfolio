@@ -98,7 +98,7 @@ body > * {
 .tag, .section-tag {
     color: var(--accent);
     letter-spacing: 3px;
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 700;
 }
 
